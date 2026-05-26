@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Titanic Survival Predictor</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            padding: 40px;
+            background: rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        .container {
+            margin-top: 50px;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            font-size: 18px;
+            color: white;
+            background: #ff9800;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: #e68900;
+        }
+
+        /* ✅ ADMIN BUTTON (top-right) */
+        .admin-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: #ff9800;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .admin-btn:hover {
+            background: #e68900;
+        }
+
+        footer {
+            margin-top: 100px;
+            padding: 20px;
+            background: rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ✅ ADMIN BUTTON -->
+<a href="/admin_login" class="admin-btn">Admin</a>
+
+
+<header>
+    <h1>🚢 Titanic Survival Predictor</h1>
+    <p>Predict whether a passenger would survive the Titanic disaster using Machine Learning</p>
+</header>
+
+<div class="container">
+    <h2>Welcome!</h2>
+    <p>Enter passenger details and let our AI model predict survival chances.</p>
+
+    <a href="/login" class="btn">Start Prediction</a>
+</div>
+
+<footer>
+    <p>© 2026 Titanic ML Project | Built with ❤️</p>
+</footer>
+
+</body>
+</html>

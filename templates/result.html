@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color: white;
+            text-align: center;
+        }
+
+        .box {
+            margin: 100px auto;
+            width: 400px;
+            padding: 30px;
+            background: rgba(0,0,0,0.6);
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #ff9800;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>{{ result }}</h1>
+
+    <h2>Survival Chance: {{ percent }}%</h2>
+
+    <p><strong>Reason:</strong></p>
+    <p>{{ reason }}</p>
+
+    <br>
+    <a href="/dashboard" style="color:orange;">🔙 Try Again</a>
+</div>
+
+</body>
+</html>
